@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+pyarrow
+jsonschema
+psycopg2-binary
+seaborn
+scikit-learn
+tensorflow
+lightgbm
